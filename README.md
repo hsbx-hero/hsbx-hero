@@ -1,16 +1,23 @@
-## Hi there 👋
+#
+# HSBX. — Personal Archive
 
-<!--
-**hsbx-hero/hsbx-hero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Exploring the digital world through technology, creativity and curiosity.
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cybersecurity
+- Linux Systems
+- Networking
+- Web Development
+
+---
+
+### 🌐 Explore My Portfolio
+
+[**VISIT HSBX. ↗**](https://hsbx-portfolio.vercel.app/)
+
+---
+
+### 🔗 Connect With Me
+
+[GitHub](https://github.com/hsbx-hero) · [LinkedIn](https://www.linkedin.com/in/hassib-moodad-18647439a/) · [Instagram](https://www.instagram.com/aves_mortis/)
