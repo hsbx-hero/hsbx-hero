@@ -8,7 +8,7 @@ I'm a Computer Science student interested in:
 - Cybersecurity
 - Linux Systems
 - Networking
-- Web Development
+- Web Development (for fun)
 
 ---
 
