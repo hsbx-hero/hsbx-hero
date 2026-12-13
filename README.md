@@ -1,40 +1,56 @@
 
-<div align="center">
 
-```text
-██╗  ██╗███████╗██████╗ ██╗  ██╗
-██║  ██║██╔════╝██╔══██╗╚██╗██╔╝
-███████║███████╗██████╔╝ ╚███╔╝
-██╔══██║╚════██║██╔══██╗ ██╔██╗
-██║  ██║███████║██████╔╝██╔╝ ██╗
-╚═╝  ╚═╝╚══════╝╚═════╝ ╚═╝  ╚═╝
-```
+______________________1¶¶¶¶¶1_____________________
+_____________________1¶111¶¶¶¶____________________
+___________________¶¶¶______¶¶¶¶__________________
+___________1¶11___1¶¶1_1¶¶¶__¶¶¶1__1¶¶¶1__________
+________¶¶¶¶¶¶¶¶¶¶¶¶¶_¶¶¶¶¶¶1_¶¶¶¶¶¶¶¶¶¶¶¶________
+_______¶¶11_____¶¶¶¶1_¶¶¶¶¶¶¶_1¶¶¶¶1____1¶¶1______
+______¶¶1___1¶¶___¶¶1_¶¶¶¶¶¶¶_1¶¶__1¶¶¶¶__¶¶¶_____
+_____1¶¶__111¶¶¶¶__¶1_¶¶¶¶¶¶¶_¶¶__1¶¶¶¶¶¶_1¶¶_____
+_____1¶¶__¶¶¶¶¶¶¶¶1_¶__11¶¶¶_¶¶__¶¶¶¶¶¶¶¶_1¶¶1____
+______¶¶¶_1¶¶¶¶¶¶¶¶_1¶_¶¶1¶11¶11¶¶1¶¶¶¶¶__¶¶¶_____
+______1¶¶¶__¶¶1¶¶¶¶¶_¶¶¶¶_11¶1_¶¶¶11¶¶¶__¶¶¶______
+_____1¶¶¶¶¶¶___¶¶¶¶¶¶¶¶¶¶1¶¶¶1¶¶¶¶¶¶111¶¶¶¶1111___
+__¶¶¶1¶1111¶¶¶111¶¶¶¶1______1¶¶¶¶111¶¶¶¶1__11¶¶¶1_
+_¶¶¶___1¶¶1_1111¶¶¶¶1_________¶¶¶¶¶1__1111____¶¶¶_
+¶¶¶__¶¶¶¶¶¶11¶¶¶1¶¶¶___________¶¶¶¶¶1¶¶¶¶¶¶¶¶1__¶¶
+¶¶__1¶¶¶¶¶¶¶1¶¶¶¶¶¶1___________¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶__¶¶
+¶¶¶__¶¶¶¶¶¶¶¶¶¶¶¶¶¶¶___________¶¶¶¶¶¶¶¶¶¶¶¶¶¶1__¶¶
+_¶¶¶____111¶11¶¶¶¶¶¶1_________¶¶¶¶¶¶1111¶¶1____¶¶1
+__¶¶¶¶¶¶1__1¶¶1__1¶¶¶11____1¶¶¶¶¶111¶¶¶¶1___¶¶¶¶1_
+____1¶¶¶¶11___1¶¶¶¶¶11¶¶¶¶¶¶¶1¶¶¶¶¶¶___¶¶¶¶¶¶¶1___
+_______¶1___1¶¶¶¶¶¶1_111¶¶¶111¶¶¶11¶¶¶1__¶¶¶______
+______¶¶1_1¶¶¶¶¶¶¶¶__1_¶¶1___¶_¶¶¶¶¶¶¶¶¶__¶¶¶_____
+_____¶¶¶__¶¶¶¶¶¶¶¶__¶_1¶¶11¶_¶¶_¶¶¶¶¶¶¶¶¶_1¶¶_
+_____1¶¶__¶¶¶¶¶¶1__¶1_¶¶¶¶¶¶¶_¶¶_1¶¶¶¶¶¶1_¶¶¶_
+______¶¶___¶¶¶¶___¶¶__¶_¶¶¶¶¶_1¶¶__1¶¶¶1__¶¶1_
+_______¶¶11____1¶¶¶¶_1¶1¶¶¶¶¶_1¶¶¶¶1____¶¶¶1______
+________¶¶¶¶¶¶¶¶¶¶¶¶__¶¶¶¶¶¶1_¶¶¶¶¶¶¶¶¶¶¶¶________
+__________1¶¶¶¶1__¶¶¶__1¶¶¶__1¶¶___1¶¶¶1__________
+___________________¶¶¶1_____¶¶¶___________________
+_____________________¶¶¶¶¶¶¶¶1____________________
 
-**PERSONAL ARCHIVE — 001**
+# HSBX. — Personal Archive
 
-Exploring the digital world through technology, creativity and curiosity.
+### Exploring the digital world through technology, creativity and curiosity.
 
-[**EXPLORE MY WORLD ↗**](https://hsbx-portfolio.vercel.app/)
+I'm a Computer Science student interested in:
+
+- Cybersecurity
+- Linux Systems
+- Networking
+- Web Development
 
 ---
 
-`LINUX` · `NETWORKING` · `CYBERSECURITY` · `DEVELOPMENT`
+### 🌐 Explore My Portfolio
 
-### CONNECT WITH ME
-
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hsbx-hero)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassib-moodad-18647439a/)
-[![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aves_mortis/)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassibmoodad17@gmail.com)
+[**VISIT HSBX. ↗**](https://hsbx-portfolio.vercel.app/)
 
 ---
-
-
-</div>
-
 
 ### 🔗 Connect With Me
 
 [GitHub](https://github.com/hsbx-hero) · [LinkedIn](https://www.linkedin.com/in/hassib-moodad-18647439a/) · [Instagram](https://www.instagram.com/aves_mortis/)
-`HSBX.` © 2026 — ALWAYS LEARNING.
 
